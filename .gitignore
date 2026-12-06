@@ -1,0 +1,85 @@
+# ==============================================================================
+# VISTA — .gitignore
+# ==============================================================================
+
+# --- Python / Backend Environment & Caches ---
+backend/.venv/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+backend/vista_backend.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Frontend (Next.js / Node) ---
+frontend/node_modules/
+node_modules/
+frontend/.next/
+.next/
+frontend/out/
+out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- Environment & Local Secrets ---
+.env
+.env.local
+.env.*.local
+frontend/.env*.local
+
+# --- Model Checkpoints (Large Binary Weights) ---
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.ckpt
+checkpoints/*.safetensors
+checkpoints/*.bin
+checkpoints/*.onnx
+
+# --- Local Runtime Data, SQLite DB, Frames, Masks, Embeddings & Exports ---
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# --- Video Files & Large Test Media ---
+test_videos/*.mp4
+test_videos/*.mov
+test_videos/*.avi
+test_videos/*.mkv
+test_videos/*.webm
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# --- Logs & Temp Files ---
+*.log
+logs/
+tmp/
+
+# --- macOS & Editors ---
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
